@@ -1,5 +1,5 @@
 const sliderTabs = document.querySelectorAll(".slider-tab")
-const sliderIndicator = document.querySelectorAll(".slider-indicator")
+const sliderIndicator = document.querySelector(".slider-indicator")
 
 console.log(sliderIndicator)
 
@@ -17,5 +17,6 @@ sliderTabs.forEach((tab, index)=> {
 })
 
 const updatePagination =  (tab, index) => {
-    
+    sliderIndicator.style.transform = `translateX(${tab.offsetLeft - 20}px)`;
+    sliderIndicator.style.width = `${tab.getBoundingClientRect().width}px`
 }
