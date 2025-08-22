@@ -116,4 +116,6 @@
     font-size: .85erm;
     cursor: pointer;
     text-align: center;
+    padding: 20px 30px;
+    border-bottom:  1px solid rgb(255, 255, 255, .5);
 }
