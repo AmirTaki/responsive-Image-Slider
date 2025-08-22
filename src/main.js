@@ -20,3 +20,5 @@ const updatePagination =  (tab, index) => {
     sliderIndicator.style.transform = `translateX(${tab.offsetLeft - 20}px)`;
     sliderIndicator.style.width = `${tab.getBoundingClientRect().width}px`
 }
+
+updatePagination(sliderTabs[0], 0)
