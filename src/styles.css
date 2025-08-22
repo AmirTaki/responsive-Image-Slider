@@ -106,12 +106,21 @@
 }
 
 .slider-controls .slider-pagination {
+    position: relative;
     display: flex;
     margin: 0 auto;
     padding: 0 20px;
     max-width: 1400px;
     justify-content:space-between;
     list-style: none;
+}
+
+
+.slider-pagination .slider-indicator {
+    position: absolute;
+    bottom: 0;
+    border-bottom: 2px solid #fff;
+    width: 300px;
 }
 
 .slider-pagination .slider-tab{
