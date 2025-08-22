@@ -101,5 +101,12 @@
 .slider-conatiner .slider-controls {
     position: absolute;
     bottom: 45px;
+    z-index: 20;
+}
 
+.slider-pagination .slider-tab{
+
+    color: #fff;
+    font-size: .85erm;
+    
 }
