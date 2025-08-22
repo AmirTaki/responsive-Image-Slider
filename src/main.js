@@ -1,8 +1,8 @@
 const sliderTabs = document.querySelectorAll(".slider-tab")
 const sliderIndicator = document.querySelectorAll(".slider-indicator")
-const updatePagination = (tab, index) => {
-    sliderIndicator.style.transform = `translateX(${tab.offsetLeft - 20}px)`;
-}
+
+console.log(sliderIndicator)
+
 const swiper = new Swiper('.slider-conatiner', {
     effect: "fade",
     speed:1300,
@@ -15,3 +15,7 @@ sliderTabs.forEach((tab, index)=> {
         updatePagination(tab, index);
     }) 
 })
+
+const updatePagination =  (tab, index) => {
+    
+}
