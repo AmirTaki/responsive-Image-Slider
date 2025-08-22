@@ -27,8 +27,13 @@
     background-image: url(./img/img-1.jpg);
     background-position: center;
     background-size:cover;
-
+    
 }
+.slider-wrapper .slider-item:nth-child(2):before{}
+.slider-wrapper .slider-item:nth-child(3):before{}
+.slider-wrapper .slider-item:nth-child(4):before{}
+.slider-wrapper .slider-item:nth-child(5):before{}
+
 .slider-wrapper .slider-item .slide-content{
     color: #fff;
     z-index: 20;
