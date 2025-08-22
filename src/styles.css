@@ -1,3 +1,4 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
 
 *{
@@ -9,4 +10,11 @@
 
 .slider-wrapper .slider-item {
     position: relative;
+}
+
+.slider-wrapper .slider-item::before{
+    position: absolute;
+    content: "";
+    background-image: url();
+
 }
