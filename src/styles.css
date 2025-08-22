@@ -26,3 +26,8 @@
     background-size:cover;
 
 }
+.slider-wrapper .slider-item .slide-content{
+    color: #fff;
+    z-index: 20;
+    position: relative;
+}
