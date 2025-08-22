@@ -29,10 +29,18 @@
     background-size:cover;
     
 }
-.slider-wrapper .slider-item:nth-child(2):before{}
-.slider-wrapper .slider-item:nth-child(3):before{}
-.slider-wrapper .slider-item:nth-child(4):before{}
-.slider-wrapper .slider-item:nth-child(5):before{}
+.slider-wrapper .slider-item:nth-child(2):before{
+    background-image: url("./img/img-2.jpg");
+}
+.slider-wrapper .slider-item:nth-child(3):before{
+    background-image: url("./img/img-3.jpg");
+}
+.slider-wrapper .slider-item:nth-child(4):before{
+    background-image: url("./img/img-4.jpg");
+}
+.slider-wrapper .slider-item:nth-child(5):before{
+    background-image: url("./img/img-5.jpg");
+}
 
 .slider-wrapper .slider-item .slide-content{
     color: #fff;
