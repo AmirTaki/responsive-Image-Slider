@@ -8,6 +8,6 @@ const swiper = new Swiper('.slider-conatiner', {
 
 sliderTabs.forEach((tab, index)=> {
     tab.addEventListener("click", ()=> {
-        
-    })
+        swiper.slideTo(index)
+    }) 
 })
