@@ -53,3 +53,12 @@
     margin-top: 25px;
     line-height: 25px;   
 }
+.slider-item .slide-content .slide-button{
+    color: #fff;
+    display: block;
+    margin-top: 45px;
+    font-size: .8rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid #fff;
+}
