@@ -1,4 +1,4 @@
-const swiper = new Swiper (".slider-conatiner", {
-    effect: "fade",
-    speed: 1300
+const swiper = new Swiper('.slider-conatiner', {
+    effect: "slide",
+    speed:1300
 });
