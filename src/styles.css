@@ -49,3 +49,7 @@
     margin-top: 5px;
     text-transform: uppercase;
 }
+.slider-item .slide-content .slide-description{
+    margin-top: 25px;
+    line-height: 25px;   
+}
