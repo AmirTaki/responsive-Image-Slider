@@ -104,9 +104,16 @@
     z-index: 20;
 }
 
+.slider-controls .slider-pagination {
+    display: flex;
+    justify-content:space-between;
+    list-style: none;
+}
+
 .slider-pagination .slider-tab{
 
     color: #fff;
     font-size: .85erm;
-    
+    cursor: pointer;
+    text-align: center;
 }
