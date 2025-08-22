@@ -67,4 +67,10 @@
     padding: 14px 0;
     text-align: center;
     letter-spacing: 1px;
+    transition: .5s ease;
+}
+
+.slider-item .slide-content .slide-button:hover{
+    color: #000;
+    background: #fff;
 }
