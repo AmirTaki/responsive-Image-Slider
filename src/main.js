@@ -6,6 +6,11 @@ const sliderIndicator = document.querySelector(".slider-indicator")
 const swiper = new Swiper('.slider-conatiner', {
     effect: "fade",
     speed:1300,
+
+    navigation: {
+        prevEl: "#slide-prev",
+        nextEl: '#slide-next'
+    },
     // autoplay :{delay: 4000}
     on: {
         slideChange : () => {
