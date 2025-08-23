@@ -147,3 +147,7 @@
     background-color: #202022;
     transform: translateY(-50%);
 }
+
+.slider-navigations button#slide-prev{
+    left: 20px;
+}
