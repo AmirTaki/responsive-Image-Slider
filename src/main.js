@@ -1,6 +1,6 @@
 const sliderTabs = document.querySelectorAll(".slider-tab")
 const sliderIndicator = document.querySelector(".slider-indicator")
-
+const sliderControls = document.querySelector('.slider-controls')
 
 
 const swiper = new Swiper('.slider-conatiner', {
@@ -29,7 +29,10 @@ sliderTabs.forEach((tab, index)=> {
 
 const updateIndicator =  (tab, index) => {
     sliderIndicator.style.transform = `translateX(${tab.offsetLeft - 20}px)`;
-    sliderIndicator.style.width = `${tab.getBoundingClientRect().width}px`
+    sliderIndicator.style.width = `${tab.getBoundingClientRect().width}px`;
+
+    const scrollLeft = sliderTabs[index].offsetLeft - sliderControls.
+    offsetWidth / 2 + sliderTabs[index].offsetWidth / 2;
 }
 
 updateIndicator(sliderTabs[0], 0)
