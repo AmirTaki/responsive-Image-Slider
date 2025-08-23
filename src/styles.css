@@ -173,4 +173,8 @@
         bottom:  -15px;
         background: none;
     }
+
+    .slider-navigations button:hover {
+        background-color: none   ;
+    }
 }
