@@ -178,3 +178,9 @@
         background-color: none   ;
     }
 }
+
+@media (max-width : 768px){
+    .slider-wrapper .slider-item .slide-content > * {
+        max-width: 100%   
+    }
+}
