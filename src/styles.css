@@ -172,6 +172,10 @@
 }
 
 @media (max-width: 1024px){
+    .slider-wrapper .slider-item .slide-content,
+    .slider-controls .slider-pagination {
+        width: 100%;
+    }
     .slider-wrapper .slider-item .slide-content > * {
         max-width: 66%;    
     }
