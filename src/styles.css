@@ -165,7 +165,8 @@
 }
 
 @media (max-width: 1536px){
-    .slider-wrapper .slider-item .slide-content {
+    .slider-wrapper .slider-item .slide-content,
+    .slider-controls .slider-pagination {
         width: 85%;
     }
 }
