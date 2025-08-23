@@ -138,7 +138,12 @@
 .slider-navigations button {
     position: absolute;
     top: 50%;
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+    z-index: 20;
     color: #fff;
+    border: none;
     background-color: #202022;
     transform: translateY(-50%);
 }
