@@ -1,12 +1,17 @@
 const sliderTabs = document.querySelectorAll(".slider-tab")
 const sliderIndicator = document.querySelector(".slider-indicator")
 
-console.log(sliderIndicator)
+
 
 const swiper = new Swiper('.slider-conatiner', {
     effect: "fade",
     speed:1300,
     // autoplay :{delay: 4000}
+    on: {
+        slideChange : () => {
+            const currentTabIndex = [...sliderTabs].indexOf(sliderTabs[swiper.activeIndex])
+        }
+    }
 });
 
 sliderTabs.forEach((tab, index)=> {
@@ -23,5 +28,5 @@ const updatePagination =  (tab, index) => {
 
 updatePagination(sliderTabs[0], 0)
 
+window.addEventListener("resize", () => updatePagination(sliderTabs[swiper.activeIndex], 0));
 
-window.addEventListener("resize", () => updatePagination(sliderTabs[0], 0));
