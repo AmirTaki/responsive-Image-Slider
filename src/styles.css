@@ -148,6 +148,12 @@
     transform: translateY(-50%);
     transition: .4s ease;
 }
+
+.slider-navigations button.swiper-button-disabled{
+    display: none;
+}
+
+
 .slider-navigations button:hover {
     background: #323235;
 }
