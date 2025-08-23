@@ -87,8 +87,10 @@
     font-weight: 700;
     margin-top: 5px;
     text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(60%);
 }
-.slider-item.swiper-slide-active :where() {
+.slider-item.swiper-slide-active :where(.slide-subtitle, .slide-title ) {
     animation:  animate_opacity .8s .6s linear forwards;
 }
 
@@ -97,6 +99,7 @@
     
     100%{
         opacity: 1;
+        transform: translateY(0%);
     }
 }
 .slider-item .slide-content .slide-description{
