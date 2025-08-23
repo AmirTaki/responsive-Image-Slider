@@ -77,7 +77,9 @@
 
 .slider-item .slide-content .slide-subtitle{
     font-size: 1rem;
-    font-weight: normal
+    font-weight: normal;
+    opacity: 0;
+    transform: translateY(60%);
 }
 
 .slider-item .slide-content .slide-title{
@@ -85,6 +87,17 @@
     font-weight: 700;
     margin-top: 5px;
     text-transform: uppercase;
+}
+.slider-item.swiper-slide-active :where() {
+    animation:  animate_opacity .8s .6s linear forwards;
+}
+
+
+@keyframes  animate_opacity {
+    
+    100%{
+        opacity: 1;
+    }
 }
 .slider-item .slide-content .slide-description{
     margin-top: 25px;
