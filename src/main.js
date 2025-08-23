@@ -17,7 +17,8 @@ const swiper = new Swiper('.slider-conatiner', {
             const currentTabIndex = [...sliderTabs].indexOf(sliderTabs[swiper.activeIndex]);
             updateIndicator(sliderTabs[swiper.activeIndex] ,currentTabIndex);
         }
-    }
+    }, 
+    reachEnd: () => swiper.autoplay.stop()
 });
 
 sliderTabs.forEach((tab, index)=> {
