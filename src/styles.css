@@ -151,3 +151,6 @@
 .slider-navigations button#slide-prev{
     left: 20px;
 }
+.slider-navigations button#slide-next{
+    right: 20px;
+}
