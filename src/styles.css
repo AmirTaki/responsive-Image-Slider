@@ -134,6 +134,9 @@
 .slider-item .slide-content .slide-button span{
     opacity: 0;
 }
+.slider-item.swiper-slide-active .slide-button span{
+    animation:  animate_opacity .6s 1.3s linear forwards;
+}
 .slider-item.swiper-slide-active .slide-button {
     animation:  animate_button .6s 1.3s linear forwards;
 }

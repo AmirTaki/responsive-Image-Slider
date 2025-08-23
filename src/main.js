@@ -11,7 +11,7 @@ const swiper = new Swiper('.slider-conatiner', {
         prevEl: "#slide-prev",
         nextEl: '#slide-next'
     },
-    // autoplay :{delay: 4000}
+    autoplay :{delay: 4000},
     on: {
         slideChange : () => {
             const currentTabIndex = [...sliderTabs].indexOf(sliderTabs[swiper.activeIndex]);
