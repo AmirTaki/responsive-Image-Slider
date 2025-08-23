@@ -9,7 +9,8 @@ const swiper = new Swiper('.slider-conatiner', {
     // autoplay :{delay: 4000}
     on: {
         slideChange : () => {
-            const currentTabIndex = [...sliderTabs].indexOf(sliderTabs[swiper.activeIndex])
+            const currentTabIndex = [...sliderTabs].indexOf(sliderTabs[swiper.activeIndex]);
+            updateIndicator(sliderTabs[swiper.activeIndex] ,currentTabIndex);
         }
     }
 });
@@ -17,16 +18,16 @@ const swiper = new Swiper('.slider-conatiner', {
 sliderTabs.forEach((tab, index)=> {
     tab.addEventListener("click", ()=> {
         swiper.slideTo(index);
-        updatePagination(tab, index);
+        updateIndicator(tab, index);
     }) 
 })
 
-const updatePagination =  (tab, index) => {
+const updateIndicator =  (tab, index) => {
     sliderIndicator.style.transform = `translateX(${tab.offsetLeft - 20}px)`;
     sliderIndicator.style.width = `${tab.getBoundingClientRect().width}px`
 }
 
-updatePagination(sliderTabs[0], 0)
+updateIndicator(sliderTabs[0], 0)
 
-window.addEventListener("resize", () => updatePagination(sliderTabs[swiper.activeIndex], 0));
+window.addEventListener("resize", () => updateIndicator(sliderTabs[swiper.activeIndex], 0));
 
