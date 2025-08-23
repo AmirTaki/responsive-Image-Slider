@@ -22,3 +22,6 @@ const updatePagination =  (tab, index) => {
 }
 
 updatePagination(sliderTabs[0], 0)
+
+
+window.addEventListener("resize", () => updatePagination(sliderTabs[0], 0));
