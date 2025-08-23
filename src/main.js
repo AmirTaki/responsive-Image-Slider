@@ -31,8 +31,8 @@ const updateIndicator =  (tab, index) => {
     sliderIndicator.style.transform = `translateX(${tab.offsetLeft - 20}px)`;
     sliderIndicator.style.width = `${tab.getBoundingClientRect().width}px`;
 
-    const scrollLeft = sliderTabs[index].offsetLeft - sliderControls.
-    offsetWidth / 2 + sliderTabs[index].offsetWidth / 2;
+    const scrollLeft = sliderTabs[index].offsetLeft - sliderControls.offsetWidth / 2 + sliderTabs[index].offsetWidth / 2;
+    sliderControls.scrollTop({left: scrollLeft, behavior: "smooth"})
 }
 
 updateIndicator(sliderTabs[0], 0)
